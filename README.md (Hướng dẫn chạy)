@@ -1,0 +1,16 @@
+# VnStock AI Agent
+
+## Cài đặt
+pip install -r requirements.txt
+
+## Chạy API
+uvicorn app.main:app --reload
+
+## Gửi request
+POST http://localhost:8000/ask
+{
+  "question": "Lấy dữ liệu OHLCV 10 ngày gần nhất HPG?"
+}
+
+## Chạy test
+pytest -q
